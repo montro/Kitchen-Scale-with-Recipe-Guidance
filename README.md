@@ -1,4 +1,5 @@
 # Kitchen Scale with Recipe Guidance
+This project was created with AI assistance. The 3D model and code were created independently and refined with AI.
 
 A DIY kitchen scale that doesn't just weigh — it walks you through a recipe. The OLED shows the
 target for each ingredient, how much you have already added, and whether it matches. Four printed
