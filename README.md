@@ -9,6 +9,8 @@ rotary encoder with push button.
 
 ![Kitchen scale weighing a 300 g pack](images/scale-in-use.jpg)
 
+**Print files:** [Makerworld – Kitchen Scale with ESP32-C3, OLED, Rotary Encoder](https://makerworld.com/en/models/3882957-kitchen-scale-with-esp32-c3-oled-rotary-encoder#profileId-4499668)
+
 ---
 
 ## Features
@@ -65,6 +67,9 @@ ESP32-C3 from deep sleep. The 100 kΩ pull-up sits between D3 and 3V3.
 
 The single-part files are plain JSCAD exports. `DIY_Kitchenscale.3mf` is the prepared print
 project — use this one if you just want to print.
+
+The printed parts are also published on Makerworld, including the print profile:
+[Makerworld – Kitchen Scale with ESP32-C3, OLED, Rotary Encoder](https://makerworld.com/en/models/3882957-kitchen-scale-with-esp32-c3-oled-rotary-encoder#profileId-4499668)
 
 ## Print settings
 
